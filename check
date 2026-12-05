@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B - <<'PY'
+import json
+import subprocess
+
+footer = 'not tax advice; not checked: deductibility, income limits, Part III, qualified disaster distributions (line 15b)'
+def run(args, expected):
+    result = subprocess.run(['python3', '-B', '-m', 'form_8606_check', *args], capture_output=True, text=True)
+    assert result.returncode == expected, (args, result.returncode, result.stderr)
+    if expected == 2:
+        assert not result.stdout
+    return result.stdout
+assert run(['samples/valid.json'], 0).rstrip().endswith(footer)
+assert json.loads(run(['--json', 'samples/valid.json'], 0))['exit_code'] == 0
+run(['--whole-dollars', 'samples/valid.json'], 0)
+assert run(['samples/fail.json'], 1).rstrip().endswith(footer)
+for name in ('invalid_json', 'invalid_negative', 'invalid_missing_key'):
+    run(['samples/' + name + '.json'], 2)
+for args in ([], ['--bogus'], ['--whol']):
+    run(args, 2)
+PY
+if find . \( -name __pycache__ -o -name '*.pyc' \) -print | grep -q .; then
+    echo 'bytecode artifacts found' >&2
+    exit 1
+fi
