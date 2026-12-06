@@ -1,0 +1,50 @@
+{
+  "forms": [
+    {
+      "year": 2020,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 0,
+      "line6": 0,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {
+        "line10": "1.000"
+      }
+    },
+    {
+      "year": 2024,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 0,
+      "line6": 93000,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {
+        "line14": 6510
+      }
+    },
+    {
+      "year": 2025,
+      "line1": 0,
+      "line2": 6510,
+      "line4": 0,
+      "line6": 0,
+      "line7": 0,
+      "line8": 0,
+      "stated": {}
+    },
+    {
+      "year": 2027,
+      "line1": 0,
+      "line2": 15000,
+      "line4": 0,
+      "line6": 70000,
+      "line7": 10000,
+      "line8": 20000,
+      "stated": {
+        "line15c": 8500
+      }
+    }
+  ]
+}
