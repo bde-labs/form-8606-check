@@ -1,0 +1,121 @@
+{
+  "forms": [
+    {
+      "year": 2000,
+      "line1": 7000,
+      "line2": 12345,
+      "line4": 0,
+      "line6": 150000,
+      "line7": 0,
+      "line8": 20000,
+      "stated": {
+        "line10": "0.114",
+        "line11": "2276.00"
+      }
+    },
+    {
+      "year": 2002,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 2000,
+      "line6": 93000,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {
+        "line10": "0.070"
+      }
+    },
+    {
+      "year": 2004,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 2000,
+      "line6": 93000,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {
+        "line10": "0.054"
+      }
+    },
+    {
+      "year": 2006,
+      "line1": 0,
+      "line2": 50000,
+      "line4": 0,
+      "line6": 35000,
+      "line7": 5000,
+      "line8": 0,
+      "stated": {
+        "line10": "1.250"
+      }
+    },
+    {
+      "year": 2008,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 0,
+      "line6": 93000,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {
+        "line10": "0.07"
+      }
+    },
+    {
+      "year": 2010,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 0,
+      "line6": 0,
+      "line7": 0,
+      "line8": 0,
+      "stated": {
+        "line5": 7000,
+        "line10": "1.000"
+      }
+    },
+    {
+      "year": 2012,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 0,
+      "line6": 93000,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {
+        "line18": 0
+      }
+    },
+    {
+      "year": 2024,
+      "line1": 7000,
+      "line2": 0,
+      "line4": 0,
+      "line6": 93000,
+      "line7": 0,
+      "line8": 7000,
+      "stated": {}
+    },
+    {
+      "year": 2025,
+      "line1": 0,
+      "line2": 6500,
+      "line4": 0,
+      "line6": 0,
+      "line7": 0,
+      "line8": 0,
+      "stated": {}
+    },
+    {
+      "year": 2027,
+      "line1": 0,
+      "line2": 5000,
+      "line4": 0,
+      "line6": 0,
+      "line7": 0,
+      "line8": 0,
+      "stated": {},
+      "prior_line14": 6000
+    }
+  ]
+}
